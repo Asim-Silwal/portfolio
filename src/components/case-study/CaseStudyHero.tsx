@@ -33,7 +33,9 @@ export function CaseStudyHero({
         <h1 className="mt-5 text-4xl leading-[1.05] font-semibold sm:text-5xl md:text-6xl">
           {title}
         </h1>
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">{subtitle}</p>
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+          {subtitle}
+        </p>
       </Reveal>
 
       <Reveal delay={120} className="mt-12">
@@ -41,7 +43,9 @@ export function CaseStudyHero({
           {meta.map((m) => (
             <div key={m.label}>
               <dt className="label-meta">{m.label}</dt>
-              <dd className="mt-2 text-sm leading-relaxed text-foreground">{m.value}</dd>
+              <dd className="mt-2 text-sm leading-relaxed text-foreground">
+                {m.value}
+              </dd>
             </div>
           ))}
         </dl>

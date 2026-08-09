@@ -17,7 +17,12 @@ export const projects: Project[] = [
     year: "2025",
     summary:
       "Speaking-first heritage language learning experience focused initially on Newari.",
-    tags: ["Product Design", "Mobile App", "Design System", "Interaction Design"],
+    tags: [
+      "Product Design",
+      "Mobile App",
+      "Design System",
+      "Interaction Design",
+    ],
     placeholder: "JYOO HERO IMAGE",
     imageSrc: "/images/Jyoo-cover-image.png",
     href: "/work/jyoo",

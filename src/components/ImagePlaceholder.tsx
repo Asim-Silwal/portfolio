@@ -31,7 +31,10 @@ export function ImagePlaceholder({
         <img
           src={src}
           alt={alt ?? label}
-          className={cn("absolute inset-0 h-full w-full", imageClassName ?? "object-cover")}
+          className={cn(
+            "absolute inset-0 h-full w-full",
+            imageClassName ?? "object-cover",
+          )}
         />
       ) : (
         <>

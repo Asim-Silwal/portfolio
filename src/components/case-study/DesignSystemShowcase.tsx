@@ -37,8 +37,12 @@ export function DesignSystemShowcase() {
         <div className="h-full rounded-2xl border border-border bg-card p-6">
           <p className="label-meta">Type scale</p>
           <div className="mt-5 space-y-3">
-            <p className="text-4xl font-semibold tracking-tight">Display / 40</p>
-            <p className="text-2xl font-semibold tracking-tight">Heading / 24</p>
+            <p className="text-4xl font-semibold tracking-tight">
+              Display / 40
+            </p>
+            <p className="text-2xl font-semibold tracking-tight">
+              Heading / 24
+            </p>
             <p className="text-base">Body / 16 — speaking-first lesson copy</p>
             <p className="label-meta">Label / 11 — metadata</p>
           </div>
@@ -46,7 +50,11 @@ export function DesignSystemShowcase() {
       </Reveal>
 
       <Reveal delay={120} className="md:col-span-12">
-        <ImagePlaceholder label="JYOO DESIGN SYSTEM" ratio="16 / 9" className="rounded-3xl" />
+        <ImagePlaceholder
+          label="JYOO DESIGN SYSTEM"
+          ratio="16 / 9"
+          className="rounded-3xl"
+        />
       </Reveal>
     </div>
   );

@@ -20,7 +20,10 @@ export function CaseStudySection({
   className?: string | undefined;
 }) {
   return (
-    <section id={id} className={cn("container-editorial py-20 md:py-28", className)}>
+    <section
+      id={id}
+      className={cn("container-editorial py-20 md:py-28", className)}
+    >
       <div className="grid gap-10 md:grid-cols-12">
         <Reveal className="md:col-span-4">
           <p className="label-meta">

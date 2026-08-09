@@ -32,7 +32,10 @@ export function Navbar() {
         aria-label="Primary"
         className="container-editorial flex h-16 items-center justify-between gap-6"
       >
-        <Link to="/" className="flex items-center gap-2.5 text-sm font-semibold tracking-tight">
+        <Link
+          to="/"
+          className="flex items-center gap-2.5 text-sm font-semibold tracking-tight"
+        >
           <span aria-hidden className="size-2 rounded-full bg-primary" />
           Asim Silwal
         </Link>
