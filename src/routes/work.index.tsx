@@ -15,7 +15,8 @@ export const Route = createFileRoute("/work/")({
       { property: "og:title", content: "Work — Asim Silwal" },
       {
         property: "og:description",
-        content: "Products, interfaces and systems designed from idea to high-fidelity prototype.",
+        content:
+          "Products, interfaces and systems designed from idea to high-fidelity prototype.",
       },
     ],
   }),

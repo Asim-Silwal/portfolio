@@ -20,10 +20,14 @@ export const Route = createFileRoute("/")({
         content:
           "I design digital experiences that feel simple, useful and unmistakably human. Product design, design systems and UI engineering.",
       },
-      { property: "og:title", content: "Asim Silwal — Product Designer & UI Engineer" },
+      {
+        property: "og:title",
+        content: "Asim Silwal — Product Designer & UI Engineer",
+      },
       {
         property: "og:description",
-        content: "Clean interfaces, thoughtful interactions and systems that ship.",
+        content:
+          "Clean interfaces, thoughtful interactions and systems that ship.",
       },
     ],
   }),
@@ -31,13 +35,36 @@ export const Route = createFileRoute("/")({
 });
 
 const principles = [
-  { n: "01", title: "Understand", body: "Start with the problem, context and people." },
-  { n: "02", title: "Simplify", body: "Turn complex requirements into clear experiences." },
-  { n: "03", title: "Systemize", body: "Build reusable visual and interaction patterns." },
-  { n: "04", title: "Refine", body: "Polish the details that make an interface feel finished." },
+  {
+    n: "01",
+    title: "Understand",
+    body: "Start with the problem, context and people.",
+  },
+  {
+    n: "02",
+    title: "Simplify",
+    body: "Turn complex requirements into clear experiences.",
+  },
+  {
+    n: "03",
+    title: "Systemize",
+    body: "Build reusable visual and interaction patterns.",
+  },
+  {
+    n: "04",
+    title: "Refine",
+    body: "Polish the details that make an interface feel finished.",
+  },
 ];
 
-const pipeline = ["Idea", "Wireframe", "System", "High-fidelity UI", "Prototype", "Production"];
+const pipeline = [
+  "Idea",
+  "Wireframe",
+  "System",
+  "High-fidelity UI",
+  "Prototype",
+  "Production",
+];
 
 function Index() {
   const featuredProject = projects[0]!;
@@ -48,12 +75,15 @@ function Index() {
       <section className="container-editorial pt-6 pb-20 md:pt-10 md:pb-28">
         <div className="grid gap-12 lg:grid-cols-[1.2fr_minmax(320px,0.8fr)] lg:items-center">
           <Reveal className="max-w-2xl">
-            <p className="label-meta text-primary">Product Designer &amp; UI Engineer</p>
+            <p className="label-meta text-primary">
+              Product Designer &amp; UI Engineer
+            </p>
             <h1 className="mt-6 text-[3.2rem] leading-[1.02] font-display font-semibold sm:text-[4.4rem] md:text-[5rem]">
               I design polished digital products that feel easy to use.
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground">
-              I build interfaces, systems and interactions that feel polished, purposeful, and easy to use.
+              I build interfaces, systems and interactions that feel polished,
+              purposeful, and easy to use.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
               <ButtonLink to="/work">View my work</ButtonLink>
@@ -79,7 +109,10 @@ function Index() {
       </section>
 
       {/* SELECTED WORK */}
-      <section id="work" className="container-editorial border-t border-border py-20 md:py-28">
+      <section
+        id="work"
+        className="container-editorial border-t border-border py-20 md:py-28"
+      >
         <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
           <SectionHeading
             eyebrow=""
@@ -104,7 +137,8 @@ function Index() {
                   JYOO
                 </h2>
                 <p className="mt-4 max-w-xl text-base leading-relaxed text-muted-foreground">
-                  Speaking-first heritage language learning experience focused initially on Newari.
+                  Speaking-first heritage language learning experience focused
+                  initially on Newari.
                 </p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <span className="rounded-full border border-border px-3 py-1 text-xs uppercase tracking-[0.25em] text-muted-foreground">
@@ -146,17 +180,29 @@ function Index() {
         />
         <ol className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {principles.map((p, i) => (
-            <Reveal key={p.n} delay={i * 70} as="li" className="border-t border-border pt-5">
+            <Reveal
+              key={p.n}
+              delay={i * 70}
+              as="li"
+              className="border-t border-border pt-5"
+            >
               <p className="label-meta text-primary">{p.n}</p>
-              <h3 className="mt-3 text-lg font-semibold tracking-tight">{p.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{p.body}</p>
+              <h3 className="mt-3 text-lg font-semibold tracking-tight">
+                {p.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {p.body}
+              </p>
             </Reveal>
           ))}
         </ol>
       </section>
 
       {/* ABOUT */}
-      <section id="about" className="container-editorial border-t border-border py-20 md:py-28">
+      <section
+        id="about"
+        className="container-editorial border-t border-border py-20 md:py-28"
+      >
         <div className="grid gap-12 md:grid-cols-12">
           <Reveal className="md:col-span-7">
             <p className="label-meta">About</p>
@@ -165,16 +211,18 @@ function Index() {
             </h2>
             <div className="mt-8 max-w-xl space-y-5 leading-relaxed text-muted-foreground md:text-lg">
               <p>
-                I'm a Product Designer &amp; UI Engineer who enjoys turning ideas into clear,
-                thoughtful digital experiences.
+                I'm a Product Designer &amp; UI Engineer who enjoys turning
+                ideas into clear, thoughtful digital experiences.
               </p>
               <p>
-                My work sits between UX, visual design and implementation. I care about structure,
-                typography, interaction and the small details that make products feel intuitive.
+                My work sits between UX, visual design and implementation. I
+                care about structure, typography, interaction and the small
+                details that make products feel intuitive.
               </p>
               <p>
-                I'm particularly drawn to clean interfaces, subtle branding and design systems that
-                make products easier to build and easier to use.
+                I'm particularly drawn to clean interfaces, subtle branding and
+                design systems that make products easier to build and easier to
+                use.
               </p>
             </div>
           </Reveal>
@@ -202,14 +250,21 @@ function Index() {
             Let's build something thoughtful.
           </h2>
           <p className="mt-5 max-w-xl leading-relaxed text-muted-foreground md:text-lg">
-            I'm open to full-time and part-time remote opportunities, freelance projects and
-            interesting collaborations.
+            I'm open to full-time and part-time remote opportunities, freelance
+            projects and interesting collaborations.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-3">
-            <ButtonAnchor variant="primary" href="mailto:silwalasim70@gmail.com">
+            <ButtonAnchor
+              variant="primary"
+              href="mailto:silwalasim70@gmail.com"
+            >
               Get in touch
             </ButtonAnchor>
-            <ButtonAnchor href={LINKEDIN_URL} target="_blank" rel="noreferrer noopener">
+            <ButtonAnchor
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+            >
               LinkedIn
             </ButtonAnchor>
           </div>

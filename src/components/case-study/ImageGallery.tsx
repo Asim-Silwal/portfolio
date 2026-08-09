@@ -30,7 +30,13 @@ export function ImageGallery({
   );
 }
 
-export function FullBleedImage({ label, ratio = "16 / 9" }: { label: string; ratio?: string }) {
+export function FullBleedImage({
+  label,
+  ratio = "16 / 9",
+}: {
+  label: string;
+  ratio?: string;
+}) {
   return (
     <Reveal>
       <ImagePlaceholder label={label} ratio={ratio} className="rounded-3xl" />

@@ -16,7 +16,9 @@ export function ProcessStep({
       <p className="label-meta text-primary">{index}</p>
       <h3 className="mt-3 text-lg font-semibold tracking-tight">{title}</h3>
       {description ? (
-        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{description}</p>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          {description}
+        </p>
       ) : null}
     </Reveal>
   );

@@ -27,22 +27,33 @@ export function ProjectCard({ project }: { project: Project }) {
           {project.tags[0] ?? "Case study"}
         </span>
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <h3 className="text-3xl font-semibold tracking-tight">{project.name}</h3>
-          <span className="label-meta text-muted-foreground">{project.year}</span>
+          <h3 className="text-3xl font-semibold tracking-tight">
+            {project.name}
+          </h3>
+          <span className="label-meta text-muted-foreground">
+            {project.year}
+          </span>
         </div>
       </div>
-      <p className="text-base leading-relaxed text-muted-foreground">{project.summary}</p>
+      <p className="text-base leading-relaxed text-muted-foreground">
+        {project.summary}
+      </p>
       <ProjectMeta items={project.tags.slice(1)} />
       <div className="mt-4">
         {project.href ? (
           <span className="inline-flex items-center gap-2 text-sm font-medium text-primary">
             Read case study
-            <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
+            <span
+              aria-hidden
+              className="transition-transform duration-300 group-hover:translate-x-1"
+            >
               →
             </span>
           </span>
         ) : (
-          <span className="text-sm font-medium text-muted-foreground">{project.status}</span>
+          <span className="text-sm font-medium text-muted-foreground">
+            {project.status}
+          </span>
         )}
       </div>
     </div>
@@ -69,5 +80,9 @@ export function ProjectCard({ project }: { project: Project }) {
     );
   }
 
-  return <article className="rounded-[2rem] border border-border bg-card shadow-sm">{inner}</article>;
+  return (
+    <article className="rounded-[2rem] border border-border bg-card shadow-sm">
+      {inner}
+    </article>
+  );
 }
